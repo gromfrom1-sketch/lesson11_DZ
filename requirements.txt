@@ -1,0 +1,4 @@
+google-genai
+chromadb
+rank-bm25
+python-dotenv

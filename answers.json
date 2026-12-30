@@ -1,0 +1,98 @@
+[
+  {
+    "id": "q01",
+    "question": "Скільки чекати на паперову книжку, якщо я живу в Канаді?",
+    "answer": "Доставка паперових книжок до Канади триває від 15 до 30 днів [publisher_rules#014].",
+    "used_ids": [
+      "publisher_rules#014",
+      "Pravyla_povernennia#000",
+      "publisher_rules#004"
+    ]
+  },
+  {
+    "id": "q02",
+    "question": "У паперовому романі бракує кількох сторінок, а я його вже почав читати. Що робити?",
+    "answer": "Паперову книжку з друкарським браком (зокрема, з відсутніми сторінками) видавництво замінює протягом 60 днів з дня отримання, навіть якщо її вже читали [publisher_rules#004]. Доставку заміни оплачує видавництво [publisher_rules#004].",
+    "used_ids": [
+      "publisher_rules#004",
+      "Pravyla_povernennia#001",
+      "pravyla_pryiomu_rukopysiv#001"
+    ]
+  },
+  {
+    "id": "q03",
+    "question": "Ми хочемо купити книжки для шкільної бібліотеки. Чи буде дешевше?",
+    "answer": "Так, публічні бібліотеки та школи купують книжки зі знижкою 35% незалежно від кількості примірників [publisher_rules#003]. Для цього потрібен лист на бланку закладу [publisher_rules#003].",
+    "used_ids": [
+      "publisher_rules#003",
+      "publisher_rules#001",
+      "FAQ_dostavka#000"
+    ]
+  },
+  {
+    "id": "q04",
+    "question": "Мені 16 років, я написав повість. Чи можу я її вам надіслати?",
+    "answer": "Так, ви можете надіслати рукопис, оскільки автори віком від 14 до 18 років можуть подати рукопис, додавши до листа письмову згоду одного з батьків [pravyla_pryiomu_rukopysiv#000].",
+    "used_ids": [
+      "pravyla_pryiomu_rukopysiv#000",
+      "Dlia_avtoriv#000",
+      "pravyla_pryiomu_rukopysiv#004"
+    ]
+  },
+  {
+    "id": "q05",
+    "question": "Я у відпустці й не встигаю забрати замовлення з пошти. Скільки воно там пролежить?",
+    "answer": "Посилка чекає на покупця у відділенні Нової пошти 7 днів, і цей строк можна один раз продовжити ще на 5 днів через чат підтримки [publisher_rules#013].",
+    "used_ids": [
+      "publisher_rules#013",
+      "publisher_rules#012",
+      "publisher_rules#015"
+    ]
+  },
+  {
+    "id": "q06",
+    "question": "Я вже викладав свій роман в інтернеті. Ви його візьмете?",
+    "answer": "Публікації в інтернеті не є перешкодою для прийняття твору, якщо було продано менше ніж 500 примірників [pravyla_pryiomu_rukopysiv#003].",
+    "used_ids": [
+      "pravyla_pryiomu_rukopysiv#003",
+      "publisher_rules#006",
+      "pravyla_pryiomu_rukopysiv#000"
+    ]
+  },
+  {
+    "id": "q07",
+    "question": "Для чого потрібна адреса skarhy@zoryanyi-lyst.ua?",
+    "answer": "Адреса skarhy@zoryanyi-lyst.ua потрібна для того, щоб покупець міг подати скаргу, якщо відповідь служби підтримки не розв'язала проблему [publisher_rules#021].",
+    "used_ids": [
+      "publisher_rules#021",
+      "Kontakty#000",
+      "Dlia_avtoriv#000"
+    ]
+  },
+  {
+    "id": "q08",
+    "question": "Що надсилають у форматі DOCX?",
+    "answer": "У форматі DOCX надсилають рукопис [Dlia_avtoriv#000].",
+    "used_ids": [
+      "Dlia_avtoriv#000",
+      "pravyla_pryiomu_rukopysiv#001",
+      "publisher_rules#014"
+    ]
+  },
+  {
+    "id": "q09",
+    "question": "Яка знижка діє для студентів?",
+    "answer": "У базі знань немає відповіді на це питання.",
+    "used_ids": [
+      "Prohrama_loialnosti#000",
+      "publisher_rules#001",
+      "publisher_rules#019"
+    ]
+  },
+  {
+    "id": "q10",
+    "question": "Який зараз курс долара?",
+    "answer": "У базі знань немає відповіді на це питання.",
+    "used_ids": []
+  }
+]
