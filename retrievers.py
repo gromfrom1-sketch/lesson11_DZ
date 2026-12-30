@@ -4,7 +4,6 @@ from rank_bm25 import BM25Okapi
 from google.genai import types
 from config import client, MODEL, collection, embed_query
 
-# --- Усі фрагменти бази (потрібні для пошуку за словами) ---
 _all = collection.get(include=["documents", "metadatas"])
 IDS = _all["ids"]
 DOCS = _all["documents"]
@@ -12,31 +11,27 @@ TEXT_BY_ID = dict(zip(IDS, DOCS))
 
 
 def tokenize(text):
-    """Розбиваємо текст на слова в нижньому регістрі."""
     return re.findall(r"\w+", text.lower())
 
 
 bm25 = BM25Okapi([tokenize(d) for d in DOCS])
 
 
-# --- 1. Пошук за змістом (вектори, Chroma) ---
 def vector_search(question, k=10):
     res = collection.query(
         query_embeddings=[embed_query(question)],
         n_results=k,
         include=["distances"],
     )
-    return list(zip(res["ids"][0], res["distances"][0]))  # [(id, відстань)]
+    return list(zip(res["ids"][0], res["distances"][0]))
 
 
-# --- 2. Пошук за словами (BM25) ---
 def keyword_search(question, k=10):
     scores = bm25.get_scores(tokenize(question))
     ranked = sorted(zip(IDS, scores), key=lambda x: x[1], reverse=True)
     return [(doc_id, s) for doc_id, s in ranked[:k] if s > 0]
 
 
-# --- 3. Злиття за місцями (RRF) ---
 def rrf(result_lists, k=60, top=10):
     total = {}
     for results in result_lists:
@@ -50,7 +45,6 @@ def hybrid_search(question, k=10):
     return rrf([vector_search(question, k), keyword_search(question, k)], top=k)
 
 
-# --- 4. Реранкер на Gemini ---
 def rerank(question, candidates, top=3):
     numbered = "\n\n".join(
         f"[{i}] {TEXT_BY_ID[doc_id]}" for i, (doc_id, _) in enumerate(candidates)
